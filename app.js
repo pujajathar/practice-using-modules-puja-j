@@ -9,7 +9,9 @@ const city = argv.city;
 
 const weather = {
     "NewYork": "Cloudy 70F",
-     "Philadelphia": "Sunny 75F" 
+    "Philadelphia": "Sunny 75F", 
+    "Chicago": "Cloudy 80F",
+    "Boston": "Sunny 65F"
 };
 
 if(weather[city]){
